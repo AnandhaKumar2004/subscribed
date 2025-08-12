@@ -1,0 +1,16 @@
+.bg-container {
+  background-color: #1e293b;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  text-align: center;
+}
+.header {
+  color: yellow;
+}
+.desc{
+  color: #ffffff;
+}
